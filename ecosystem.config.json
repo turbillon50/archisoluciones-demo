@@ -1,0 +1,9 @@
+{
+  "apps": [{
+    "name": "archisoluciones",
+    "cwd": "/root/archisoluciones",
+    "script": "node_modules/.bin/next",
+    "args": "start -H 0.0.0.0 -p 3005",
+    "env": { "NODE_ENV": "production", "PORT": "3005" }
+  }]
+}
